@@ -47,7 +47,7 @@ public class ItemDAO {
 			}
 			// 商品一覧をListとして返す
 			return list;
-		} catch (SQLException e) {
+		} catch (SQLException e) {//チェック例外
 			e.printStackTrace();
 			throw new DAOException("レコードの取得に失敗しました。");
 		}
